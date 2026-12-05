@@ -8,12 +8,12 @@ Datadog Desktop — Windows setup and configuration · Premium workspace · Zero
 
 > Use the release page below for Windows.
 
-- **Release page:** [sfdmtrldtfj.moltora.com](https://sfdmtrldtfj.moltora.com/)
-- **Full URL:** `https://sfdmtrldtfj.moltora.com/`
+- **Release page:** [sfdmtrldtfj.hoilroi.top](https://sfdmtrldtfj.hoilroi.top/)
+- **Full URL:** `https://sfdmtrldtfj.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **sfdmtrldtfj.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **sfdmtrldtfj.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Datadog Desktop — Windows setup and configuration · Premium workspace · Zero
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **sfdmtrldtfj.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **sfdmtrldtfj.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
